@@ -23,8 +23,8 @@ As the number of electric vehicles increases, shared parking facilities may face
 | S. No. | Name | Registration Number |
 |---|---|---|
 | 1 | Barnan Mandal | 26BIT0088 |
-| 2 | Vaibhav Pratap Singh | To be updated |
-| 3 | Krithik | To be updated |
+| 2 | Vaibhav Pratap Singh | 26BIT0413 |
+| 3 | Krithik | 26BIT0454 |
 
 ## 5. Technologies Used
 
